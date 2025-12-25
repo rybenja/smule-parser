@@ -1,0 +1,17 @@
+[DEFAULT]
+# Comma-separated list of Smule usernames to check for solo recordings
+profiles = Username1,Username2,Username3,Username4
+limit = 50
+
+[EMAIL]
+# SMTP server configuration for sending email reports
+smtp_server = smtp.gmail.com
+smtp_port = 587
+
+# Email addresses
+from_email = youremail@gmail.com
+to_email = youremail@gmail.com
+
+# For Gmail, use an App Password (not your regular password)
+# Generate one at: https://support.google.com/accounts/answer/185833
+password = your_app_password_here
